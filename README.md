@@ -10,15 +10,15 @@ Welcome to my repository for the **Programming Through Problem Solving (PPS)** c
 - **Branch / Department:** AIML/First Year Division F
 - **Academic Year:** 2026-2027
 - **REPOSITORY LINK:** https://github.com/shitalsawant9210-wq?tab=repositories
-## 📂 Repository Structure
-assignment1 a.c-Syntax error fix
+ 📂 Repository Structure
+• assignment1_a.c-Syntax error fix
 (missing; and &)
-assignment1_b.c-Logicalerror fix (= vS
-assignment1 _c.c-Infinite loop fix
+• assignment1_b.c-Logicalerror fix (= vS
+• assignment1_c.c-Infinite loop fix
 (count++- count-.)
-assignment2.c-Basic File I/0 (Write &
+• assignment2.c-Basic File I/0 (Write &
 Read)
-assignment3.c -Multiple Student Records
+• assignment3.c -Multiple Student Records
 Handling via Loops
-assignment5.c-Al-commented version of
+• assignment5.c-Al-commented version of
 Assignment 3
