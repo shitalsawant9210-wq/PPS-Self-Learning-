@@ -7,12 +7,18 @@ Welcome to my repository for the **Programming Through Problem Solving (PPS)** c
 - **Student Name:** Shital Sawant
 - **Roll Number / PRN:** 122
 - **Course Name:** Programming Through Problem Solving (PPS)
-- **Branch / Department:** AIML
+- **Branch / Department:** AIML/First Year Division F
 - **Academic Year:** 2026-2027
 - **REPOSITORY LINK:** https://github.com/shitalsawant9210-wq?tab=repositories
 ## 📂 Repository Structure
-
-- `assignment1.c` - AI Coding Tutor & Error Debugging
-- `assignment2.c` - Basic File I/O (Write & Read)
-- `assignment3.c` - Multiple Student Records Handling via Loops
--'assignment5.c'-AI-commented version of Assignment 3
+assignment1 a.c-Syntax error fix
+(missing; and &)
+assignment1_b.c-Logicalerror fix (= vS
+assignment1 _c.c-Infinite loop fix
+(count++- count-.)
+assignment2.c-Basic File I/0 (Write &
+Read)
+assignment3.c -Multiple Student Records
+Handling via Loops
+assignment5.c-Al-commented version of
+Assignment 3
